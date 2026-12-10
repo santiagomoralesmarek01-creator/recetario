@@ -370,7 +370,7 @@
       { "nombre": "Harina leudante", "medida": "300 g", "imagen": "self-raising flour" },
       { "nombre": "Manteca", "medida": "150 g", "imagen": "butter" },
       { "nombre": "Azúcar", "medida": "120 g", "imagen": "sugar" },
-      { "nombre": "Huevo", "medida": "1", "imagen": "Egg" },
+      { "nombre": "Huevo", "medida": "1", "imagen": "Eggs" },
       { "nombre": "Yemas", "medida": "2", "imagen": "Egg Yolks" },
       { "nombre": "Esencia de vainilla", "medida": "1 cdta", "imagen": "Vanilla Extract" },
       { "nombre": "Ralladura de limón", "medida": "1 limón", "imagen": "Lemon Zest" },
@@ -1161,7 +1161,7 @@
       { "nombre": "Harina de maíz precocida amarilla", "medida": "3 cdas", "imagen": "Yellow Masarepa" },
       { "nombre": "Leche", "medida": "½ taza", "imagen": "Milk" },
       { "nombre": "Azúcar", "medida": "2 cdas", "imagen": "sugar" },
-      { "nombre": "Huevo", "medida": "1", "imagen": "Egg" },
+      { "nombre": "Huevo", "medida": "1", "imagen": "Eggs" },
       { "nombre": "Manteca", "medida": "para la sartén", "imagen": "butter" },
       { "nombre": "Queso fresco", "medida": "300 g", "imagen": "Queso Fresco" },
       { "nombre": "Sal", "medida": "una pizca", "imagen": "salt" }
@@ -1188,7 +1188,7 @@
     "ingredientes": [
       { "nombre": "Harina 0000", "medida": "300 g", "imagen": "plain flour" },
       { "nombre": "Manteca", "medida": "50 g", "imagen": "butter" },
-      { "nombre": "Huevo", "medida": "1", "imagen": "Egg" },
+      { "nombre": "Huevo", "medida": "1", "imagen": "Eggs" },
       { "nombre": "Agua", "medida": "100 ml", "imagen": "water" },
       { "nombre": "Azúcar", "medida": "1 cdta", "imagen": "sugar" },
       { "nombre": "Sal", "medida": "½ cdta", "imagen": "salt" },
@@ -1782,6 +1782,34 @@
       "En un bol mezclar las dos harinas, agregar lo licuado y mezclar hasta integrar. Sumar el anís y el queso.",
       "Agregar el polvo de hornear con movimientos suaves y volcar en el molde.",
       "Hornear 40 minutos, hasta que un palillo salga seco."
+    ]
+  },
+  {
+    "slug": "masa-para-arrolladitos-primavera",
+    "nombre": "Masa para arrolladitos primavera",
+    "categoria": "Miscellaneous",
+    "origen": "Argentina",
+    "porciones": 12,
+    "minutos": 30,
+    "descripcion": "Masa casera tipo panqueque, con harina, huevo y agua: las hojas se cocinan de un lado en sartén y quedan finitas para enrollar.",
+    "etiquetas": ["Masa casera", "Sartén", "Para rellenar"],
+    "verTambien": [{ "id": "53373", "texto": "Arrolladitos primavera (el relleno y cómo cocinarlos)" }],
+    "ingredientes": [
+      { "nombre": "Harina 0000", "medida": "200 g", "imagen": "plain flour" },
+      { "nombre": "Huevo", "medida": "1", "imagen": "Eggs" },
+      { "nombre": "Agua", "medida": "400 ml", "imagen": "Water" },
+      { "nombre": "Aceite vegetal", "medida": "1 cda y un poco para la sartén", "imagen": "Vegetable oil" },
+      { "nombre": "Sal", "medida": "1 pizca", "imagen": "Salt" }
+    ],
+    "pasos": [
+      "Batir el huevo con el agua, el aceite y la sal. Agregar la harina de a poco, batiendo, hasta lograr una mezcla lisa y sin grumos, un poco más líquida que la de panqueques. Si quedan grumos, pasarla por un colador.",
+      "Dejar descansar la mezcla 15 minutos en la heladera.",
+      "Calentar a fuego medio-bajo una sartén antiadherente de unos 20 cm y pincelarla apenas con aceite.",
+      "Volcar un cucharón chico de mezcla y girar la sartén para cubrir el fondo con una capa bien fina.",
+      "Cocinar sin dar vuelta, alrededor de 1 minuto, hasta que la superficie se vea seca y los bordes empiecen a despegarse. No tiene que dorarse.",
+      "Pasar la hoja a un plato con el lado cocido hacia abajo y seguir con el resto, apilándolas. Rinde unas 12 hojas.",
+      "Para armar: poner el relleno frío en la parte de abajo de cada hoja (del lado crudo), doblar los costados hacia adentro y enrollar bien apretado. Cerrar el borde con una pasta de harina y agua.",
+      "Freír en aceite a 180 °C unos 3 o 4 minutos, dándolos vuelta, hasta que estén dorados, o cocinar en freidora de aire pincelados con aceite. Las hojas también se pueden freezar separadas con papel manteca."
     ]
   }
 ]

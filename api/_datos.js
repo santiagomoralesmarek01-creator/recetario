@@ -65,6 +65,7 @@ export function recetasDeLaCasa() {
     ingredientes: (r.ingredientes || []).map((i) => [i.medida, i.nombre].filter(Boolean).join(' ')),
     pasos: r.pasos || [],
     etiquetas: r.etiquetas || [],
+    verTambien: r.verTambien || [],
   }));
 }
 
@@ -82,13 +83,14 @@ function recetaDelMundo(id) {
   return {
     id: r.id,
     nombre: r.nombre,
-    descripcion: '',
+    descripcion: r.descripcion || '',
     categoria: r.categoria || '',
     origen: r.origen || '',
     imagen: r.imagen || '',
     ingredientes: (r.ingredientes || []).map(([nombre, medida]) => [medida, nombre].filter(Boolean).join(' ')),
     pasos: r.pasos || [],
     etiquetas: r.etiquetas || [],
+    verTambien: r.verTambien || [],
   };
 }
 

@@ -3,6 +3,7 @@
 Entrada (data/fuente/):
   mealdb-en.json        catálogo original (lo baja descargar-mealdb.mjs)
   nombres-es.json       nombres de recetas traducidos a mano
+  extras-es.json        descripción y "Ver también" escritos a mano, por id
   ingredientes-es.json  ingredientes traducidos a mano
   pasos-es.json         caché de pasos ya traducidos (se completa solo)
 
@@ -195,6 +196,7 @@ def traducir_fragmento(catalogo, cache, numero, total):
 
 def armar(catalogo, cache):
     nombres = json.loads((FUENTE / "nombres-es.json").read_text())
+    extras = json.loads((FUENTE / "extras-es.json").read_text())
     ingredientes = json.loads((FUENTE / "ingredientes-es.json").read_text())
     # TheMealDB no trae el país de algunas recetas: se completa a mano acá.
     origenes = json.loads((FUENTE / "origenes-es.json").read_text())
@@ -234,6 +236,8 @@ def armar(catalogo, cache):
         }
         if faltan:
             detalle["pasosEnIngles"] = True
+        # Campos escritos a mano (descripción para Google, enlaces "Ver también").
+        detalle.update(extras.get(rid, {}))
         (SALIDA / f"{rid}.json").write_text(json.dumps(detalle, ensure_ascii=False, separators=(",", ":")))
         indice.append([rid, nombres[rid], receta["categoria"], detalle["origen"], receta["imagen"],
                        "|".join(i[0] for i in ings)])

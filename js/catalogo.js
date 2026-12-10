@@ -66,6 +66,8 @@ export async function obtener(id) {
     origenDatos: 'mealdb',
     nombre: d.nombre,
     nombreOriginal: d.original,
+    descripcion: d.descripcion || '',
+    verTambien: d.verTambien || [],
     categoria: d.categoria,
     origen: d.origen,
     imagen: d.imagen,
