@@ -234,6 +234,14 @@ def armar(catalogo, cache):
         }
         if faltan:
             detalle["pasosEnIngles"] = True
+        # Campos escritos a mano en el archivo (descripción para Google y
+        # enlaces "Ver también"): se conservan al regenerar.
+        anterior = SALIDA / f"{rid}.json"
+        if anterior.exists():
+            previo = json.loads(anterior.read_text())
+            for campo in ("descripcion", "verTambien"):
+                if campo in previo:
+                    detalle[campo] = previo[campo]
         (SALIDA / f"{rid}.json").write_text(json.dumps(detalle, ensure_ascii=False, separators=(",", ":")))
         indice.append([rid, nombres[rid], receta["categoria"], detalle["origen"], receta["imagen"],
                        "|".join(i[0] for i in ings)])

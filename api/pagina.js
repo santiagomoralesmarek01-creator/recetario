@@ -111,6 +111,15 @@ function parecidas(r) {
     .map((o) => [rutaReceta(o.id, o.nombre), o.nombre]);
 }
 
+// Enlaces que la receta pide a mano (por ejemplo, la masa casera de un relleno).
+function verTambien(r) {
+  const lista = todas();
+  return (r.verTambien || []).map(({ id, texto }) => {
+    const destino = lista.find((o) => String(o.id) === String(id));
+    return destino && [rutaReceta(destino.id, destino.nombre), texto || destino.nombre];
+  }).filter(Boolean);
+}
+
 function todas() {
   return [...recetasDeLaCasa(), ...indiceDelMundo()];
 }
@@ -129,7 +138,7 @@ async function armar(ruta) {
       descripcion: descripcionReceta(r),
       imagen: r.imagen,
       canonica,
-      contenido: contenidoReceta(r) + enlaces(`Más recetas de ${(CATEGORIAS[r.categoria] || 'la casa').toLowerCase()}`, parecidas(r)),
+      contenido: contenidoReceta(r) + enlaces('Ver también', verTambien(r)) + enlaces(`Más recetas de ${(CATEGORIAS[r.categoria] || 'la casa').toLowerCase()}`, parecidas(r)),
       jsonld: datosEstructurados(r, SITIO + canonica),
       indexar: true,
     };
