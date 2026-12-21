@@ -370,7 +370,7 @@
       { "nombre": "Harina leudante", "medida": "300 g", "imagen": "self-raising flour" },
       { "nombre": "Manteca", "medida": "150 g", "imagen": "butter" },
       { "nombre": "Azúcar", "medida": "120 g", "imagen": "sugar" },
-      { "nombre": "Huevo", "medida": "1", "imagen": "Egg" },
+      { "nombre": "Huevo", "medida": "1", "imagen": "Eggs" },
       { "nombre": "Yemas", "medida": "2", "imagen": "Egg Yolks" },
       { "nombre": "Esencia de vainilla", "medida": "1 cdta", "imagen": "Vanilla Extract" },
       { "nombre": "Ralladura de limón", "medida": "1 limón", "imagen": "Lemon Zest" },
@@ -1161,7 +1161,7 @@
       { "nombre": "Harina de maíz precocida amarilla", "medida": "3 cdas", "imagen": "Yellow Masarepa" },
       { "nombre": "Leche", "medida": "½ taza", "imagen": "Milk" },
       { "nombre": "Azúcar", "medida": "2 cdas", "imagen": "sugar" },
-      { "nombre": "Huevo", "medida": "1", "imagen": "Egg" },
+      { "nombre": "Huevo", "medida": "1", "imagen": "Eggs" },
       { "nombre": "Manteca", "medida": "para la sartén", "imagen": "butter" },
       { "nombre": "Queso fresco", "medida": "300 g", "imagen": "Queso Fresco" },
       { "nombre": "Sal", "medida": "una pizca", "imagen": "salt" }
@@ -1188,7 +1188,7 @@
     "ingredientes": [
       { "nombre": "Harina 0000", "medida": "300 g", "imagen": "plain flour" },
       { "nombre": "Manteca", "medida": "50 g", "imagen": "butter" },
-      { "nombre": "Huevo", "medida": "1", "imagen": "Egg" },
+      { "nombre": "Huevo", "medida": "1", "imagen": "Eggs" },
       { "nombre": "Agua", "medida": "100 ml", "imagen": "water" },
       { "nombre": "Azúcar", "medida": "1 cdta", "imagen": "sugar" },
       { "nombre": "Sal", "medida": "½ cdta", "imagen": "salt" },
@@ -1782,6 +1782,249 @@
       "En un bol mezclar las dos harinas, agregar lo licuado y mezclar hasta integrar. Sumar el anís y el queso.",
       "Agregar el polvo de hornear con movimientos suaves y volcar en el molde.",
       "Hornear 40 minutos, hasta que un palillo salga seco."
+    ]
+  },
+  {
+    "slug": "masa-para-arrolladitos-primavera",
+    "nombre": "Masa para arrolladitos primavera",
+    "categoria": "Miscellaneous",
+    "origen": "Argentina",
+    "porciones": 12,
+    "minutos": 30,
+    "descripcion": "Masa casera tipo panqueque, con harina, huevo y agua: las hojas se cocinan de un lado en sartén y quedan finitas para enrollar.",
+    "etiquetas": ["Masa casera", "Sartén", "Para rellenar"],
+    "verTambien": [{ "id": "53373", "texto": "Arrolladitos primavera (el relleno y cómo cocinarlos)" }],
+    "ingredientes": [
+      { "nombre": "Harina 0000", "medida": "200 g", "imagen": "plain flour" },
+      { "nombre": "Huevo", "medida": "1", "imagen": "Eggs" },
+      { "nombre": "Agua", "medida": "400 ml", "imagen": "Water" },
+      { "nombre": "Aceite vegetal", "medida": "1 cda y un poco para la sartén", "imagen": "Vegetable oil" },
+      { "nombre": "Sal", "medida": "1 pizca", "imagen": "Salt" }
+    ],
+    "pasos": [
+      "Batir el huevo con el agua, el aceite y la sal. Agregar la harina de a poco, batiendo, hasta lograr una mezcla lisa y sin grumos, un poco más líquida que la de panqueques. Si quedan grumos, pasarla por un colador.",
+      "Dejar descansar la mezcla 15 minutos en la heladera.",
+      "Calentar a fuego medio-bajo una sartén antiadherente de unos 20 cm y pincelarla apenas con aceite.",
+      "Volcar un cucharón chico de mezcla y girar la sartén para cubrir el fondo con una capa bien fina.",
+      "Cocinar sin dar vuelta, alrededor de 1 minuto, hasta que la superficie se vea seca y los bordes empiecen a despegarse. No tiene que dorarse.",
+      "Pasar la hoja a un plato con el lado cocido hacia abajo y seguir con el resto, apilándolas. Rinde unas 12 hojas.",
+      "Para armar: poner el relleno frío en la parte de abajo de cada hoja (del lado crudo), doblar los costados hacia adentro y enrollar bien apretado. Cerrar el borde con una pasta de harina y agua.",
+      "Freír en aceite a 180 °C unos 3 o 4 minutos, dándolos vuelta, hasta que estén dorados, o cocinar en freidora de aire pincelados con aceite. Las hojas también se pueden freezar separadas con papel manteca."
+    ]
+  },
+  {
+    "slug": "corviche-de-pescado",
+    "nombre": "Corviche de pescado",
+    "categoria": "Starter",
+    "origen": "Ecuador",
+    "porciones": 10,
+    "minutos": 60,
+    "descripcion": "Bocado frito manabita: masa de plátano verde rallado con maní, rellena de pescado guisado. Se come con curtido de cebolla y ají.",
+    "etiquetas": ["Frito", "Para compartir", "Costa ecuatoriana"],
+    "ingredientes": [
+      { "nombre": "Plátano macho", "medida": "4 verdes", "imagen": "Plantain" },
+      { "nombre": "Pescado blanco firme (merluza, corvina o atún)", "medida": "500 g", "imagen": "Hake" },
+      { "nombre": "Maní tostado sin sal, molido", "medida": "1 taza", "imagen": "Peanuts" },
+      { "nombre": "Cebolla", "medida": "1 grande", "imagen": "onion" },
+      { "nombre": "Morrón verde", "medida": "1", "imagen": "Green Pepper" },
+      { "nombre": "Ajo", "medida": "3 dientes", "imagen": "garlic" },
+      { "nombre": "Aceite de achiote (o aceite con 1 cdta de pimentón dulce)", "medida": "3 cdas", "imagen": "paprika" },
+      { "nombre": "Comino", "medida": "1/2 cdta", "imagen": "Cumin" },
+      { "nombre": "Cilantro", "medida": "1 puñado picado", "imagen": "coriander" },
+      { "nombre": "Sal y pimienta", "medida": "a gusto", "imagen": "salt" },
+      { "nombre": "Aceite vegetal", "medida": "para freír", "imagen": "Vegetable oil" }
+    ],
+    "pasos": [
+      "Hacer el refrito: calentar el aceite de achiote y rehogar la cebolla, el morrón y el ajo bien picados con el comino, sal y pimienta, unos 8 minutos. Separar la mitad para la masa.",
+      "Cortar el pescado en trozos chicos y cocinarlo 5 minutos en la otra mitad del refrito con 2 cucharadas del maní y un chorrito de agua, hasta que se pueda desmenuzar. Sumar el cilantro y dejar enfriar.",
+      "Pelar los plátanos verdes (cortar las puntas, hacer un tajo a lo largo y sacar la cáscara) y rallarlos con la parte fina del rallador.",
+      "Mezclar el verde rallado con el refrito reservado, el resto del maní y sal, y amasar con las manos unos minutos hasta que la masa se una. Si está muy húmeda, apretarla en un repasador para sacar líquido.",
+      "Con las manos húmedas, tomar una porción de masa del tamaño de un huevo grande, aplanarla en la palma, poner una cucharada de relleno y cerrar dándole forma ovalada con puntas.",
+      "Freír en abundante aceite a fuego medio (unos 170 °C), de a pocos, dándolos vuelta, hasta que estén dorados y crocantes por fuera, unos 6 a 8 minutos. Escurrir sobre papel.",
+      "Servir calientes con curtido de cebolla morada, tomate y limón, y ají. Si no conseguís plátano verde, buscalo en verdulerías de comunidad boliviana, dominicana o paraguaya: la banana común no sirve porque es dulce."
+    ]
+  },
+  {
+    "slug": "ceviche-de-pescado-ecuatoriano",
+    "nombre": "Ceviche de pescado ecuatoriano",
+    "categoria": "Seafood",
+    "origen": "Ecuador",
+    "porciones": 4,
+    "minutos": 270,
+    "descripcion": "El ceviche de la costa de Ecuador: pescado curado en limón, con tomate, cebolla morada, morrón y un toque de naranja. Más jugoso que el peruano.",
+    "etiquetas": ["Sin cocción", "Fresco", "Costa ecuatoriana"],
+    "ingredientes": [
+      { "nombre": "Pescado blanco fresco (corvina o merluza)", "medida": "500 g", "imagen": "Hake" },
+      { "nombre": "Limones", "medida": "12 a 14 (jugo)", "imagen": "Lemon" },
+      { "nombre": "Naranja", "medida": "1 (jugo)", "imagen": "orange" },
+      { "nombre": "Cebolla morada", "medida": "1 grande", "imagen": "red onions" },
+      { "nombre": "Tomates", "medida": "2 maduros", "imagen": "tomatoes" },
+      { "nombre": "Morrón rojo o verde", "medida": "1", "imagen": "Red Pepper" },
+      { "nombre": "Cilantro", "medida": "1 puñado picado", "imagen": "coriander" },
+      { "nombre": "Aceite de girasol", "medida": "1 cda", "imagen": "Vegetable oil" },
+      { "nombre": "Sal", "medida": "a gusto", "imagen": "salt" },
+      { "nombre": "Ají picante", "medida": "a gusto (opcional)" }
+    ],
+    "pasos": [
+      "Cortar el pescado en cubos de 1 a 2 cm, sin espinas ni piel. Ponerlo en un bol de vidrio con sal y el jugo de 8 limones, que lo cubra. Tapar y llevar a la heladera unas 4 horas, hasta que esté blanco por dentro.",
+      "Mientras, cortar la cebolla morada en pluma fina, frotarla con un poco de sal, enjuagarla y dejarla en el jugo de 2 limones para que pierda fuerza.",
+      "Picar los tomates sin semillas y el morrón en cubitos chicos.",
+      "Escurrir el pescado (tirar ese jugo) y mezclarlo con la cebolla, el tomate, el morrón, el cilantro, el jugo de la naranja, el resto del jugo de limón, el aceite y sal. Debe quedar bastante caldo.",
+      "Dejar reposar 15 minutos en la heladera y servir bien frío, con chifles o pochoclo salado y ají aparte.",
+      "Ceviche mixto: sumar 250 g de camarones o langostinos limpios, hervidos 1 minuto y enfriados en agua con hielo, junto con el resto de los ingredientes del paso 4."
+    ]
+  },
+  {
+    "slug": "bollos-de-pescado",
+    "nombre": "Bollos de pescado",
+    "categoria": "Seafood",
+    "origen": "Ecuador",
+    "porciones": 8,
+    "minutos": 90,
+    "descripcion": "Tamales de la costa ecuatoriana: masa de plátano verde con maní y relleno de pescado en salsa de maní, envueltos en hoja y cocidos al vapor.",
+    "etiquetas": ["Al vapor", "Envuelto", "Costa ecuatoriana"],
+    "ingredientes": [
+      { "nombre": "Plátano macho", "medida": "5 verdes", "imagen": "Plantain" },
+      { "nombre": "Pescado blanco firme o atún fresco", "medida": "700 g", "imagen": "Hake" },
+      { "nombre": "Pasta de maní sin azúcar", "medida": "200 g", "imagen": "Peanut Butter" },
+      { "nombre": "Cebolla", "medida": "2", "imagen": "onion" },
+      { "nombre": "Morrón verde", "medida": "2", "imagen": "Green Pepper" },
+      { "nombre": "Tomates", "medida": "2", "imagen": "tomatoes" },
+      { "nombre": "Ajo", "medida": "4 dientes", "imagen": "garlic" },
+      { "nombre": "Aceite de achiote (o aceite con 2 cdtas de pimentón dulce)", "medida": "4 cdas", "imagen": "paprika" },
+      { "nombre": "Comino", "medida": "1 cdta", "imagen": "Cumin" },
+      { "nombre": "Caldo de pescado o agua", "medida": "2 tazas", "imagen": "Fish Stock" },
+      { "nombre": "Cilantro", "medida": "1 puñado picado", "imagen": "coriander" },
+      { "nombre": "Sal y pimienta", "medida": "a gusto", "imagen": "salt" },
+      { "nombre": "Hojas de plátano (o papel aluminio)", "medida": "8 a 10" }
+    ],
+    "pasos": [
+      "Hacer un refrito con el aceite de achiote, la cebolla, el morrón, el tomate y el ajo picados, el comino, sal y pimienta, unos 10 minutos.",
+      "Disolver la pasta de maní en el caldo, sumarla al refrito y cocinar 5 minutos. Separar la mitad de esta salsa.",
+      "Agregar el pescado en trozos a la otra mitad de la salsa y cocinar 10 a 15 minutos a fuego bajo. Sumar el cilantro.",
+      "Pelar y rallar los plátanos verdes con la parte fina del rallador. Mezclarlos con la salsa de maní reservada y sal, y cocinar en una olla a fuego bajo 10 minutos, revolviendo sin parar, hasta que la masa espese y se despegue de la olla. Dejar entibiar.",
+      "Pasar las hojas de plátano unos segundos por el fuego para que se ablanden y limpiarlas con un trapo húmedo. Poner 2 cucharadas de masa en el centro de cada hoja, encima 1 o 2 trozos de pescado con su salsa, y tapar con otra cucharada de masa.",
+      "Cerrar la hoja como un paquete y atarlo con hilo de cocina. Con papel aluminio, envolver bien apretado.",
+      "Cocinar al vapor (en una olla con rejilla y poca agua, tapada) 30 a 40 minutos, hasta que la masa esté firme. Servir con limón, curtido de cebolla y ají.",
+      "Bollo mixto: sumar camarones o langostinos al relleno en los últimos 3 minutos del paso 3."
+    ]
+  },
+  {
+    "slug": "cazuela-de-pescado",
+    "nombre": "Cazuela de pescado",
+    "categoria": "Seafood",
+    "origen": "Ecuador",
+    "porciones": 6,
+    "minutos": 75,
+    "descripcion": "Plato manabita al horno: crema espesa de plátano verde y maní con pescado en salsa, gratinada en cazuela de barro.",
+    "etiquetas": ["Horno", "Costa ecuatoriana"],
+    "ingredientes": [
+      { "nombre": "Plátano macho", "medida": "4 verdes", "imagen": "Plantain" },
+      { "nombre": "Pescado blanco firme (merluza, corvina o abadejo)", "medida": "800 g", "imagen": "Hake" },
+      { "nombre": "Maní tostado sin sal, molido (o 1/2 taza de pasta de maní)", "medida": "1 taza", "imagen": "Peanuts" },
+      { "nombre": "Caldo de pescado", "medida": "5 tazas", "imagen": "Fish Stock" },
+      { "nombre": "Cebolla", "medida": "1 grande", "imagen": "onion" },
+      { "nombre": "Morrón rojo", "medida": "1", "imagen": "Red Pepper" },
+      { "nombre": "Tomate", "medida": "1", "imagen": "Tomato" },
+      { "nombre": "Ajo", "medida": "3 dientes", "imagen": "garlic" },
+      { "nombre": "Aceite de achiote (o aceite con 2 cdtas de pimentón dulce)", "medida": "3 cdas", "imagen": "paprika" },
+      { "nombre": "Comino", "medida": "1 cdta", "imagen": "Cumin" },
+      { "nombre": "Cilantro", "medida": "1 puñado picado", "imagen": "coriander" },
+      { "nombre": "Sal y pimienta", "medida": "a gusto", "imagen": "salt" }
+    ],
+    "pasos": [
+      "Precalentar el horno a 180 °C.",
+      "Hacer un refrito con el aceite de achiote, la cebolla, el morrón, el tomate y el ajo picados, el comino, sal y pimienta, unos 10 minutos.",
+      "Licuar el maní con 1 taza de caldo y sumarlo al refrito junto con el resto del caldo. Llevar a hervor.",
+      "Pelar y rallar los plátanos verdes. Agregarlos de a poco al caldo hirviendo sin dejar de revolver, y cocinar a fuego bajo 15 a 20 minutos, revolviendo, hasta tener una crema espesa. Probar la sal.",
+      "Salpimentar el pescado cortado en trozos grandes.",
+      "En una cazuela de barro o fuente para horno, poner la mitad de la crema de verde, acomodar el pescado encima con el cilantro y cubrir con el resto de la crema.",
+      "Hornear 30 minutos, hasta que la superficie esté dorada. Servir con arroz blanco, limón y ají.",
+      "Cazuela mixta: reemplazar la mitad del pescado por camarones o langostinos limpios y calamar en aros."
+    ]
+  },
+  {
+    "slug": "tonga-manaba",
+    "nombre": "Tonga manaba",
+    "categoria": "Chicken",
+    "origen": "Ecuador",
+    "porciones": 4,
+    "minutos": 90,
+    "descripcion": "El almuerzo del campo de Manabí: arroz amarillo, pollo guisado, salsa de maní y maduro frito, envueltos en hoja de plátano.",
+    "etiquetas": ["Envuelto", "Para llevar", "Costa ecuatoriana"],
+    "ingredientes": [
+      { "nombre": "Presas de pollo (muslo y pata)", "medida": "4", "imagen": "chicken thighs" },
+      { "nombre": "Arroz", "medida": "2 tazas", "imagen": "Rice" },
+      { "nombre": "Plátano macho", "medida": "2 maduros (bien amarillos)", "imagen": "Plantain" },
+      { "nombre": "Maní tostado sin sal (o 1/2 taza de pasta de maní)", "medida": "1 taza", "imagen": "Peanuts" },
+      { "nombre": "Cebolla", "medida": "1 grande", "imagen": "onion" },
+      { "nombre": "Morrón rojo", "medida": "1", "imagen": "Red Pepper" },
+      { "nombre": "Ajo", "medida": "4 dientes", "imagen": "garlic" },
+      { "nombre": "Aceite de achiote (o aceite con 2 cdtas de pimentón dulce)", "medida": "4 cdas", "imagen": "paprika" },
+      { "nombre": "Comino", "medida": "1 cdta", "imagen": "Cumin" },
+      { "nombre": "Cilantro", "medida": "1 puñado picado", "imagen": "coriander" },
+      { "nombre": "Caldo de pollo", "medida": "3 tazas", "imagen": "Chicken Stock" },
+      { "nombre": "Sal y pimienta", "medida": "a gusto", "imagen": "salt" },
+      { "nombre": "Aceite vegetal", "medida": "para freír", "imagen": "Vegetable oil" },
+      { "nombre": "Hojas de plátano (o papel aluminio)", "medida": "4 grandes" }
+    ],
+    "pasos": [
+      "Salpimentar el pollo con el comino y la mitad del ajo picado. Dejar 30 minutos.",
+      "En una olla, rehogar en 2 cucharadas de aceite de achiote la cebolla, el morrón y el resto del ajo picados. Dorar el pollo, sumar 2 tazas de caldo y cocinar tapado 35 a 40 minutos, hasta que esté tierno. Agregar el cilantro.",
+      "Mientras, hacer el arroz amarillo: calentar el resto del aceite de achiote, sumar el arroz, revolver 1 minuto, agregar 4 tazas de agua y sal, y cocinar tapado a fuego bajo 18 minutos.",
+      "Salsa de maní: licuar el maní con la taza de caldo restante y 1/2 taza de la salsa del pollo, y cocinar 5 minutos hasta que espese.",
+      "Pelar los maduros, cortarlos a lo largo en tajadas y freírlos hasta dorar.",
+      "Pasar las hojas de plátano por el fuego para que se ablanden. En el centro de cada una poner 1 taza de arroz, una presa con salsa del guiso, 2 cucharadas de salsa de maní y 2 tajadas de maduro.",
+      "Cerrar la hoja como un paquete y atar. Dejar reposar 5 minutos (o calentar 10 minutos al vapor) para que el arroz tome el sabor de la hoja. Se abre en la mesa y se come directo de la hoja."
+    ]
+  },
+  {
+    "slug": "tigrillo-con-chicharron",
+    "nombre": "Tigrillo con chicharrón",
+    "categoria": "Breakfast",
+    "origen": "Ecuador",
+    "porciones": 3,
+    "minutos": 35,
+    "descripcion": "Desayuno de Zaruma: plátano verde hervido y pisado, salteado con huevo, cebolla y queso fresco, con chicharrón crocante.",
+    "etiquetas": ["Desayuno", "Sartén"],
+    "ingredientes": [
+      { "nombre": "Plátano macho", "medida": "3 verdes", "imagen": "Plantain" },
+      { "nombre": "Huevos", "medida": "3", "imagen": "Eggs" },
+      { "nombre": "Queso fresco o cremoso desmenuzado", "medida": "150 g", "imagen": "Queso Fresco" },
+      { "nombre": "Chicharrón de cerdo (o panceta en cubos)", "medida": "150 g", "imagen": "Bacon" },
+      { "nombre": "Cebolla de verdeo", "medida": "2 ramas", "imagen": "Spring onions" },
+      { "nombre": "Manteca", "medida": "2 cdas", "imagen": "butter" },
+      { "nombre": "Cilantro", "medida": "1 cda picado", "imagen": "coriander" },
+      { "nombre": "Sal", "medida": "a gusto", "imagen": "salt" }
+    ],
+    "pasos": [
+      "Pelar los plátanos, cortarlos en trozos y hervirlos en agua con sal 20 a 25 minutos, hasta que estén tiernos. Escurrir y pisarlos en caliente con un tenedor, dejando algunos trozos (no tiene que quedar puré).",
+      "Si usás panceta, dorarla en la sartén hasta que esté crocante y retirarla. Si usás chicharrón ya hecho, cortarlo en trozos chicos.",
+      "En la misma sartén, con la manteca, rehogar la cebolla de verdeo picada 2 minutos.",
+      "Agregar el verde pisado y saltear 3 minutos, hasta que tome color en algunas partes.",
+      "Sumar los huevos batidos con sal y revolver hasta que cuajen apenas, integrados al verde.",
+      "Fuera del fuego, mezclar con el queso, el chicharrón y el cilantro. Servir caliente, con café."
+    ]
+  },
+  {
+    "slug": "chifles",
+    "nombre": "Chifles",
+    "categoria": "Side",
+    "origen": "Ecuador",
+    "porciones": 4,
+    "minutos": 25,
+    "descripcion": "Láminas finas de plátano verde fritas y saladas. El acompañante del ceviche y del encebollado en Ecuador.",
+    "etiquetas": ["Frito", "Snack", "Sin gluten"],
+    "ingredientes": [
+      { "nombre": "Plátano macho", "medida": "3 verdes", "imagen": "Plantain" },
+      { "nombre": "Aceite vegetal", "medida": "para freír", "imagen": "Vegetable oil" },
+      { "nombre": "Sal", "medida": "a gusto", "imagen": "salt" }
+    ],
+    "pasos": [
+      "Pelar los plátanos verdes: cortar las puntas, hacer un tajo a lo largo de la cáscara y sacarla con los dedos.",
+      "Cortarlos en láminas muy finas (1 a 2 mm) con una mandolina o pelapapas, en redondeles o a lo largo. Dejarlas en agua fría con sal 10 minutos y secarlas muy bien.",
+      "Calentar abundante aceite a 170-180 °C y freír de a pocas láminas, separándolas, 2 a 3 minutos hasta que estén doradas y dejen de burbujear.",
+      "Escurrir sobre papel y salar enseguida. Se guardan crocantes unos días en un frasco cerrado."
     ]
   }
 ]

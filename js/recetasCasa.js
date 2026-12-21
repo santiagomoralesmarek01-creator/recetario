@@ -39,6 +39,7 @@ function normalizar(r) {
     etiquetas: r.etiquetas || [],
     ingredientes: normalizarIngredientesPropios(r.ingredientes || []),
     pasos: r.pasos || [],
+    verTambien: r.verTambien || [],
   };
 }
 

@@ -1,0 +1,32 @@
+{
+  "52938": {
+    "descripcion": "Las patties de Jamaica: masa amarilla y crocante, rellena de carne picada con pimienta de Jamaica y tomillo."
+  },
+  "52946": {
+    "descripcion": "Langostinos salteados en wok con maní, ají picante y una salsa agridulce de soja, un clásico de la cocina de Sichuan."
+  },
+  "53042": {
+    "descripcion": "El sándwich de bife más popular de Portugal: lomo marinado en ajo, en pan tostado, con salsa verde picante de piri-piri."
+  },
+  "53178": {
+    "descripcion": "Aros de calamar fritos, crocantes por fuera y tiernos por dentro, con mayonesa de ajo para acompañar."
+  },
+  "53181": {
+    "descripcion": "Guiso de porotos pintos con pollo, chorizo colorado, papines y pimentón, en una sola olla."
+  },
+  "53307": {
+    "descripcion": "Chucrut casero de remolacha y repollo colorado, fermentado con sal y alcaravea. Fermenta desde 5 días y dura meses en la heladera."
+  },
+  "53373": {
+    "descripcion": "Rellenos de cerdo, repollo y zanahoria, en freidora de aire o fritos. Si no conseguís la masa, se puede hacer casera.",
+    "verTambien": [
+      {
+        "id": "c-masa-para-arrolladitos-primavera",
+        "texto": "Masa casera para arrolladitos primavera (cómo hacerla)"
+      }
+    ]
+  },
+  "53535": {
+    "descripcion": "Postre cremoso de leche, azúcar y maicena, de textura firme como un flan."
+  }
+}
