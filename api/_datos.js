@@ -59,7 +59,8 @@ export function recetasDeLaCasa() {
     descripcion: r.descripcion || '',
     categoria: r.categoria || '',
     origen: r.origen || '',
-    imagen: r.imagen || '',
+    // Las fotos propias (img/recetas/…) van con el dominio, para Google y las redes.
+    imagen: r.imagen && !/^https?:/.test(r.imagen) ? `${SITIO}/${r.imagen}` : r.imagen || '',
     porciones: r.porciones,
     minutos: r.minutos,
     ingredientes: (r.ingredientes || []).map((i) => [i.medida, i.nombre].filter(Boolean).join(' ')),

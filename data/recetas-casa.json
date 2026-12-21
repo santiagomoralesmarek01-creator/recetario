@@ -1814,6 +1814,9 @@
   },
   {
     "slug": "corviche-de-pescado",
+    "imagen": "img/recetas/corviche-de-pescado.jpg",
+    "creditoFoto": "Runa's Ecuadorian Food (@runas.593)",
+    "fuenteFoto": "https://www.instagram.com/runas.593/",
     "nombre": "Corviche de pescado",
     "categoria": "Starter",
     "origen": "Ecuador",
@@ -1846,6 +1849,9 @@
   },
   {
     "slug": "ceviche-de-pescado-ecuatoriano",
+    "imagen": "img/recetas/ceviche-de-pescado-ecuatoriano.jpg",
+    "creditoFoto": "Runa's Ecuadorian Food (@runas.593)",
+    "fuenteFoto": "https://www.instagram.com/runas.593/",
     "nombre": "Ceviche de pescado ecuatoriano",
     "categoria": "Seafood",
     "origen": "Ecuador",
@@ -1876,6 +1882,9 @@
   },
   {
     "slug": "bollos-de-pescado",
+    "imagen": "img/recetas/bollos-de-pescado.jpg",
+    "creditoFoto": "Runa's Ecuadorian Food (@runas.593)",
+    "fuenteFoto": "https://www.instagram.com/runas.593/",
     "nombre": "Bollos de pescado",
     "categoria": "Seafood",
     "origen": "Ecuador",
@@ -1911,6 +1920,9 @@
   },
   {
     "slug": "cazuela-de-pescado",
+    "imagen": "img/recetas/cazuela-de-pescado.jpg",
+    "creditoFoto": "Runa's Ecuadorian Food (@runas.593)",
+    "fuenteFoto": "https://www.instagram.com/runas.593/",
     "nombre": "Cazuela de pescado",
     "categoria": "Seafood",
     "origen": "Ecuador",
@@ -1945,6 +1957,9 @@
   },
   {
     "slug": "tonga-manaba",
+    "imagen": "img/recetas/tonga-manaba.jpg",
+    "creditoFoto": "Runa's Ecuadorian Food (@runas.593)",
+    "fuenteFoto": "https://www.instagram.com/runas.593/",
     "nombre": "Tonga manaba",
     "categoria": "Chicken",
     "origen": "Ecuador",
@@ -1980,6 +1995,9 @@
   },
   {
     "slug": "tigrillo-con-chicharron",
+    "imagen": "img/recetas/tigrillo-con-chicharron.jpg",
+    "creditoFoto": "Runa's Ecuadorian Food (@runas.593)",
+    "fuenteFoto": "https://www.instagram.com/runas.593/",
     "nombre": "Tigrillo con chicharrón",
     "categoria": "Breakfast",
     "origen": "Ecuador",
@@ -2008,6 +2026,9 @@
   },
   {
     "slug": "chifles",
+    "imagen": "img/recetas/chifles.jpg",
+    "creditoFoto": "Runa's Ecuadorian Food (@runas.593)",
+    "fuenteFoto": "https://www.instagram.com/runas.593/",
     "nombre": "Chifles",
     "categoria": "Side",
     "origen": "Ecuador",
