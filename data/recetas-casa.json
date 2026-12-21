@@ -2047,5 +2047,344 @@
       "Calentar abundante aceite a 170-180 °C y freír de a pocas láminas, separándolas, 2 a 3 minutos hasta que estén doradas y dejen de burbujear.",
       "Escurrir sobre papel y salar enseguida. Se guardan crocantes unos días en un frasco cerrado."
     ]
+  },
+  {
+    "slug": "vitel-tone",
+    "nombre": "Vitel toné",
+    "categoria": "Beef",
+    "origen": "Argentina",
+    "porciones": 8,
+    "minutos": 150,
+    "descripcion": "El clásico de la mesa navideña argentina: peceto frío en fetas finas con salsa cremosa de atún, anchoas y alcaparras. Se hace el día anterior.",
+    "etiquetas": ["Navidad", "Frío", "Para preparar antes"],
+    "ingredientes": [
+      { "nombre": "Peceto", "medida": "1,2 kg", "imagen": "Beef" },
+      { "nombre": "Cebolla", "medida": "1", "imagen": "onion" },
+      { "nombre": "Zanahoria", "medida": "1", "imagen": "carrots" },
+      { "nombre": "Apio", "medida": "1 rama", "imagen": "celery" },
+      { "nombre": "Laurel", "medida": "2 hojas", "imagen": "Bay Leaves" },
+      { "nombre": "Vino blanco", "medida": "1 taza", "imagen": "White Wine" },
+      { "nombre": "Atún en aceite", "medida": "1 lata (170 g escurrido)", "imagen": "tuna" },
+      { "nombre": "Anchoas", "medida": "4 a 6 filetes", "imagen": "Anchovy Fillet" },
+      { "nombre": "Alcaparras", "medida": "2 cdas y más para decorar", "imagen": "Capers" },
+      { "nombre": "Mayonesa", "medida": "1 taza", "imagen": "Mayonnaise" },
+      { "nombre": "Crema de leche", "medida": "200 ml", "imagen": "Double Cream" },
+      { "nombre": "Mostaza", "medida": "1 cdta", "imagen": "mustard" },
+      { "nombre": "Sal y pimienta", "medida": "a gusto", "imagen": "salt" }
+    ],
+    "pasos": [
+      "Limpiar el peceto de grasa y nervios. Ponerlo en una olla con la cebolla, la zanahoria, el apio, el laurel, el vino y agua que lo cubra. Salar.",
+      "Llevar a hervor, bajar el fuego y cocinar tapado 1 hora a 1 hora 15, hasta que al pincharlo salga jugo claro.",
+      "Apagar y dejar enfriar el peceto dentro del caldo: así queda jugoso. Después envolverlo en film y llevarlo a la heladera varias horas o de un día para otro (frío se corta mucho mejor).",
+      "Para la salsa, licuar el atún escurrido, las anchoas, las alcaparras, la mostaza y 1/2 taza del caldo colado hasta tener una pasta lisa.",
+      "Sumar la mayonesa y la crema y licuar unos segundos más. Probar: si quedó muy espesa, agregar caldo de a cucharadas. Salpimentar.",
+      "Cortar el peceto en fetas bien finas, acomodarlas en una fuente superponiéndolas apenas y cubrir con la salsa.",
+      "Decorar con alcaparras, tapar y dejar en la heladera al menos 2 horas antes de servir. Dura 3 días en la heladera."
+    ]
+  },
+  {
+    "slug": "pan-dulce",
+    "nombre": "Pan dulce casero",
+    "categoria": "Dessert",
+    "origen": "Argentina",
+    "porciones": 10,
+    "minutos": 300,
+    "descripcion": "Pan dulce argentino con frutas abrillantadas, pasas y nueces, aromatizado con agua de azahar y ralladura. Lleva dos levados, así que conviene empezar temprano.",
+    "etiquetas": ["Navidad", "Horno", "Con levadura"],
+    "ingredientes": [
+      { "nombre": "Harina 0000", "medida": "500 g", "imagen": "plain flour" },
+      { "nombre": "Levadura fresca", "medida": "30 g (o 10 g seca)", "imagen": "yeast" },
+      { "nombre": "Azúcar", "medida": "120 g", "imagen": "sugar" },
+      { "nombre": "Leche tibia", "medida": "120 ml", "imagen": "Milk" },
+      { "nombre": "Huevos", "medida": "2", "imagen": "Eggs" },
+      { "nombre": "Manteca blanda", "medida": "100 g", "imagen": "butter" },
+      { "nombre": "Miel", "medida": "1 cda", "imagen": "honey" },
+      { "nombre": "Esencia de vainilla", "medida": "1 cdta", "imagen": "vanilla extract" },
+      { "nombre": "Agua de azahar", "medida": "1 cda" },
+      { "nombre": "Ralladura de naranja y de limón", "medida": "de 1 de cada", "imagen": "orange" },
+      { "nombre": "Sal", "medida": "1 pizca", "imagen": "salt" },
+      { "nombre": "Frutas abrillantadas", "medida": "150 g" },
+      { "nombre": "Pasas de uva", "medida": "100 g", "imagen": "raisins" },
+      { "nombre": "Nueces picadas", "medida": "100 g", "imagen": "walnuts" }
+    ],
+    "pasos": [
+      "Esponja: mezclar la levadura con 2 cucharadas de azúcar, la leche tibia y 3 cucharadas de la harina. Tapar y dejar 20 minutos, hasta que haga espuma.",
+      "En un bol grande batir los huevos con el resto del azúcar, la miel, la vainilla, el agua de azahar y las ralladuras. Sumar la esponja.",
+      "Agregar la harina con la sal de a poco y amasar 10 minutos. Incorporar la manteca blanda en partes y seguir amasando hasta que la masa esté lisa y elástica (es pegajosa, no agregar mucha harina).",
+      "Tapar y dejar levar en un lugar tibio 1 a 2 horas, hasta que duplique.",
+      "Pasar las frutas, las pasas y las nueces por un poco de harina. Desgasificar la masa, estirarla, esparcir las frutas y amasar apenas para repartirlas.",
+      "Bollar y poner en un molde de pan dulce de papel (de 1 kg) o en un molde alto enmantecado. Tapar y dejar levar otra vez 1 a 2 horas, hasta que llegue casi al borde.",
+      "Precalentar el horno a 170 °C. Hacer un corte en cruz arriba, pintar con huevo y hornear 45 a 50 minutos, hasta que un palillo salga seco. Si se dora muy rápido, tapar con papel aluminio.",
+      "Dejar enfriar por completo antes de cortar. Al día siguiente está más rico."
+    ]
+  },
+  {
+    "slug": "matambre-arrollado",
+    "nombre": "Matambre arrollado",
+    "categoria": "Beef",
+    "origen": "Argentina",
+    "porciones": 10,
+    "minutos": 180,
+    "descripcion": "Matambre de carne relleno con huevo duro, zanahoria, morrón y verdura, arrollado, hervido y prensado. Se sirve frío en rodajas, clásico de las fiestas.",
+    "etiquetas": ["Navidad", "Frío", "Para preparar antes"],
+    "ingredientes": [
+      { "nombre": "Matambre vacuno", "medida": "1 (1,5 a 2 kg)", "imagen": "Beef" },
+      { "nombre": "Huevos duros", "medida": "4", "imagen": "Eggs" },
+      { "nombre": "Zanahorias", "medida": "2", "imagen": "carrots" },
+      { "nombre": "Morrón rojo", "medida": "1", "imagen": "Red Pepper" },
+      { "nombre": "Espinaca o acelga", "medida": "1 atado", "imagen": "spinach" },
+      { "nombre": "Ajo", "medida": "3 dientes", "imagen": "garlic" },
+      { "nombre": "Perejil", "medida": "1 puñado", "imagen": "parsley" },
+      { "nombre": "Orégano", "medida": "1 cdta", "imagen": "oregano" },
+      { "nombre": "Ají molido", "medida": "1 cdta", "imagen": "Chilli Powder" },
+      { "nombre": "Vinagre", "medida": "2 cdas", "imagen": "vinegar" },
+      { "nombre": "Sal y pimienta", "medida": "a gusto", "imagen": "salt" }
+    ],
+    "pasos": [
+      "Desgrasar el matambre dejando una capa fina. Ponerlo con la grasa hacia abajo, recortar los bordes para que quede rectangular y sacar el exceso de grasa del medio.",
+      "Picar el ajo y el perejil y mezclarlos con el orégano, el ají molido, el vinagre, sal y pimienta. Untar toda la carne.",
+      "Cubrir con las hojas de espinaca o acelga crudas. Encima, en tiras a lo largo, poner la zanahoria rallada gruesa o en bastones, el morrón en tiras y los huevos duros en cuartos.",
+      "Arrollar bien apretado en el sentido de las fibras (así después se corta sin desarmarse). Atar con hilo de cocina cada 3 cm o envolver bien apretado en un lienzo o papel film resistente al calor.",
+      "Hervir en una olla grande con agua con sal que lo cubra, a fuego suave, 2 horas.",
+      "Escurrir y prensar: ponerlo entre dos fuentes con peso encima (una olla con agua o paquetes) y dejarlo enfriar así, después en la heladera de un día para otro.",
+      "Sacar el hilo y cortar en rodajas finas. Servir frío con ensalada rusa o salsa golf."
+    ]
+  },
+  {
+    "slug": "lengua-a-la-vinagreta",
+    "nombre": "Lengua a la vinagreta",
+    "categoria": "Beef",
+    "origen": "Argentina",
+    "porciones": 6,
+    "minutos": 200,
+    "descripcion": "Lengua vacuna hervida, pelada y cortada en fetas, cubierta con una vinagreta de morrones, cebolla, huevo duro y perejil. Fiambre de las fiestas.",
+    "etiquetas": ["Navidad", "Frío", "Para preparar antes"],
+    "ingredientes": [
+      { "nombre": "Lengua vacuna", "medida": "1 (1 a 1,3 kg)", "imagen": "Beef" },
+      { "nombre": "Cebolla", "medida": "1 y otra para la vinagreta", "imagen": "onion" },
+      { "nombre": "Laurel", "medida": "2 hojas", "imagen": "Bay Leaves" },
+      { "nombre": "Morrón rojo", "medida": "1", "imagen": "Red Pepper" },
+      { "nombre": "Morrón verde", "medida": "1", "imagen": "Green Pepper" },
+      { "nombre": "Huevos duros", "medida": "2", "imagen": "Eggs" },
+      { "nombre": "Perejil", "medida": "1 puñado picado", "imagen": "parsley" },
+      { "nombre": "Ajo", "medida": "1 diente", "imagen": "garlic" },
+      { "nombre": "Aceite", "medida": "1/2 taza", "imagen": "Vegetable oil" },
+      { "nombre": "Vinagre", "medida": "1/4 taza", "imagen": "vinegar" },
+      { "nombre": "Sal y pimienta", "medida": "a gusto", "imagen": "salt" }
+    ],
+    "pasos": [
+      "Lavar bien la lengua y ponerla en una olla con agua fría, una cebolla, el laurel y sal. Hervir a fuego suave 2 horas y media a 3 horas, hasta que esté tierna al pincharla.",
+      "Sacarla y, todavía caliente, retirar la piel gruesa: con un cuchillo, hacer un corte a lo largo y tirar. Cortar la parte de la base que tenga grasa o cartílago. Dejar enfriar.",
+      "Para la vinagreta, picar bien chico la otra cebolla, los morrones, los huevos duros, el ajo y el perejil. Mezclar con el aceite, el vinagre, sal y pimienta.",
+      "Cortar la lengua fría en fetas finas, acomodarlas en una fuente y cubrir con la vinagreta.",
+      "Tapar y dejar en la heladera al menos 3 horas (mejor de un día para otro) para que tome sabor."
+    ]
+  },
+  {
+    "slug": "garrapinada",
+    "nombre": "Garrapiñada de maní",
+    "categoria": "Dessert",
+    "origen": "Argentina",
+    "porciones": 6,
+    "minutos": 25,
+    "descripcion": "Maní con cobertura crocante de azúcar caramelizado, como la de los carritos de la calle. Para la mesa dulce de Navidad y Año Nuevo.",
+    "etiquetas": ["Navidad", "Sartén", "Mesa dulce"],
+    "ingredientes": [
+      { "nombre": "Maní pelado sin sal", "medida": "250 g", "imagen": "Peanuts" },
+      { "nombre": "Azúcar", "medida": "250 g", "imagen": "sugar" },
+      { "nombre": "Agua", "medida": "125 ml", "imagen": "water" },
+      { "nombre": "Esencia de vainilla", "medida": "1 cdta", "imagen": "vanilla extract" }
+    ],
+    "pasos": [
+      "Poner el maní, el azúcar y el agua en una sartén o cacerola de fondo grueso, a fuego medio.",
+      "Revolver sin parar con cuchara de madera. Primero se forma un almíbar, después se evapora el agua y el azúcar se vuelve arenoso y blanco, pegado al maní (unos 10 minutos).",
+      "Bajar el fuego y seguir revolviendo: el azúcar de la superficie empieza a derretirse y caramelizarse, y el maní toma un color dorado brillante. Sumar la vainilla.",
+      "Cuando estén bien cubiertos y dorados, volcar enseguida sobre una placa con papel manteca y separarlos con dos cucharas mientras está caliente (cuidado, quema).",
+      "Dejar enfriar y guardar en un frasco cerrado."
+    ]
+  },
+  {
+    "slug": "pionono-salado",
+    "nombre": "Pionono salado de jamón y queso",
+    "categoria": "Starter",
+    "origen": "Argentina",
+    "porciones": 10,
+    "minutos": 40,
+    "descripcion": "Bizcochuelo fino arrollado con jamón, queso, huevo y mayonesa. Se corta en rodajas frías y es un infaltable de las picadas de fin de año.",
+    "etiquetas": ["Navidad", "Frío", "Para compartir"],
+    "ingredientes": [
+      { "nombre": "Huevos", "medida": "5", "imagen": "Eggs" },
+      { "nombre": "Azúcar", "medida": "1 cda", "imagen": "sugar" },
+      { "nombre": "Harina 0000", "medida": "5 cdas", "imagen": "plain flour" },
+      { "nombre": "Sal", "medida": "1 pizca", "imagen": "salt" },
+      { "nombre": "Jamón cocido", "medida": "200 g en fetas", "imagen": "Ham" },
+      { "nombre": "Queso de máquina", "medida": "200 g en fetas", "imagen": "Cheese" },
+      { "nombre": "Mayonesa", "medida": "4 cdas", "imagen": "Mayonnaise" },
+      { "nombre": "Huevos duros", "medida": "2", "imagen": "Eggs" },
+      { "nombre": "Lechuga y tomate", "medida": "opcional" }
+    ],
+    "pasos": [
+      "Precalentar el horno a 200 °C. Forrar una placa de unos 30 × 40 cm con papel manteca enmantecado.",
+      "Batir los huevos con el azúcar y la sal a punto letra (unos 8 a 10 minutos, hasta que duplique y forme un cordón espeso).",
+      "Agregar la harina tamizada en dos veces, con movimientos envolventes para no bajar el batido.",
+      "Extender en la placa de forma pareja y hornear 7 a 8 minutos, hasta que esté apenas dorado y elástico al tacto. No pasarse o se quiebra.",
+      "Desmoldar sobre un repasador húmedo, sacar el papel y arrollar con el repasador. Dejar enfriar así.",
+      "Desenrollar, untar con la mayonesa y cubrir con el jamón, el queso, el huevo duro picado y, si se quiere, lechuga y tomate en rodajas finas.",
+      "Arrollar bien apretado, envolver en film y llevar a la heladera 1 hora. Cortar en rodajas para servir."
+    ]
+  },
+  {
+    "slug": "pan-de-jamon",
+    "nombre": "Pan de jamón",
+    "categoria": "Pork",
+    "origen": "Venezuela",
+    "porciones": 10,
+    "minutos": 150,
+    "descripcion": "El pan navideño de Venezuela: masa dulzona arrollada con jamón, panceta, pasas y aceitunas, horneada hasta dorar. Acompaña la hallaca en la cena de Nochebuena.",
+    "etiquetas": ["Navidad", "Horno", "Con levadura"],
+    "ingredientes": [
+      { "nombre": "Harina 000 o de fuerza", "medida": "500 g", "imagen": "plain flour" },
+      { "nombre": "Levadura seca", "medida": "10 g (o 25 g fresca)", "imagen": "yeast" },
+      { "nombre": "Leche tibia", "medida": "250 ml", "imagen": "Milk" },
+      { "nombre": "Azúcar", "medida": "50 g", "imagen": "sugar" },
+      { "nombre": "Huevos", "medida": "1 y otro para pintar", "imagen": "Eggs" },
+      { "nombre": "Manteca", "medida": "60 g", "imagen": "butter" },
+      { "nombre": "Sal", "medida": "1 cdta", "imagen": "salt" },
+      { "nombre": "Jamón cocido", "medida": "400 g en fetas", "imagen": "Ham" },
+      { "nombre": "Panceta ahumada", "medida": "150 g en fetas", "imagen": "Bacon" },
+      { "nombre": "Pasas de uva", "medida": "80 g", "imagen": "raisins" },
+      { "nombre": "Aceitunas rellenas", "medida": "100 g en rodajas", "imagen": "Green Olives" },
+      { "nombre": "Papelón o azúcar negra", "medida": "2 cdas para pintar", "imagen": "Brown Sugar" }
+    ],
+    "pasos": [
+      "Disolver la levadura en la leche tibia con una cucharada de azúcar y esperar 10 minutos a que haga espuma.",
+      "Mezclar la harina con el resto del azúcar y la sal. Sumar la leche con levadura, el huevo y la manteca derretida, y amasar 10 minutos hasta tener una masa suave y elástica.",
+      "Tapar y dejar levar 1 hora, hasta que duplique.",
+      "Precalentar el horno a 180 °C. Estirar la masa en un rectángulo de unos 40 × 30 cm y 5 mm de espesor.",
+      "Cubrir con el jamón, después la panceta, y repartir las pasas y las aceitunas, dejando 2 cm libres en los bordes.",
+      "Arrollar desde el lado largo, bien apretado. Cerrar presionando el borde y las puntas hacia abajo. Pasar a una placa con papel con la unión abajo y pinchar arriba con un tenedor.",
+      "Dejar levar 30 minutos más. Pintar con huevo batido mezclado con el papelón o azúcar negra y hornear 30 a 35 minutos, hasta que esté bien dorado.",
+      "Dejar entibiar antes de cortar en rodajas."
+    ]
+  },
+  {
+    "slug": "pan-de-pascua-chileno",
+    "nombre": "Pan de pascua chileno",
+    "categoria": "Dessert",
+    "origen": "Chile",
+    "porciones": 10,
+    "minutos": 90,
+    "descripcion": "El queque navideño de Chile: húmedo, especiado con canela, clavo y nuez moscada, con frutas confitadas, pasas y nueces. Sin levadura, se hace en el día.",
+    "etiquetas": ["Navidad", "Horno", "Mesa dulce"],
+    "ingredientes": [
+      { "nombre": "Harina 0000", "medida": "500 g", "imagen": "plain flour" },
+      { "nombre": "Manteca blanda", "medida": "200 g", "imagen": "butter" },
+      { "nombre": "Azúcar rubia", "medida": "250 g", "imagen": "Brown Sugar" },
+      { "nombre": "Huevos", "medida": "4", "imagen": "Eggs" },
+      { "nombre": "Dulce de leche", "medida": "3 cdas" },
+      { "nombre": "Leche", "medida": "150 ml", "imagen": "Milk" },
+      { "nombre": "Polvo de hornear", "medida": "1 cda", "imagen": "baking powder" },
+      { "nombre": "Canela", "medida": "1 cdta", "imagen": "cinnamon" },
+      { "nombre": "Clavo de olor molido", "medida": "1/4 cdta", "imagen": "cloves" },
+      { "nombre": "Nuez moscada", "medida": "1/4 cdta", "imagen": "nutmeg" },
+      { "nombre": "Ron o coñac", "medida": "3 cdas (opcional)" },
+      { "nombre": "Frutas confitadas", "medida": "150 g" },
+      { "nombre": "Pasas de uva", "medida": "100 g", "imagen": "raisins" },
+      { "nombre": "Nueces picadas", "medida": "100 g", "imagen": "walnuts" },
+      { "nombre": "Almendras picadas", "medida": "50 g", "imagen": "almonds" }
+    ],
+    "pasos": [
+      "Si se usa, remojar las pasas y las frutas en el ron mientras se prepara el resto. Precalentar el horno a 170 °C y enmantecar y enharinar dos moldes de budín.",
+      "Batir la manteca con el azúcar hasta que esté cremosa. Sumar los huevos de a uno, batiendo bien, y después el dulce de leche.",
+      "Mezclar la harina con el polvo de hornear y las especias. Agregarla a la mezcla alternando con la leche, sin batir de más.",
+      "Pasar las frutas, las pasas, las nueces y las almendras por un poco de harina y sumarlas con espátula.",
+      "Repartir en los moldes y hornear 50 a 60 minutos, hasta que un palillo salga seco.",
+      "Dejar enfriar en el molde 10 minutos y desmoldar. Envuelto en film dura más de una semana y mejora con los días."
+    ]
+  },
+  {
+    "slug": "cola-de-mono",
+    "nombre": "Cola de mono",
+    "categoria": "Miscellaneous",
+    "origen": "Chile",
+    "porciones": 8,
+    "minutos": 30,
+    "descripcion": "El trago navideño de Chile: leche con café, canela, clavo y cáscara de naranja, con aguardiente, servido bien frío. Tiene versión sin alcohol.",
+    "etiquetas": ["Navidad", "Bebida", "Para preparar antes"],
+    "ingredientes": [
+      { "nombre": "Leche", "medida": "1 litro", "imagen": "Milk" },
+      { "nombre": "Azúcar", "medida": "150 g", "imagen": "sugar" },
+      { "nombre": "Café instantáneo", "medida": "3 cdas", "imagen": "coffee" },
+      { "nombre": "Canela", "medida": "1 rama", "imagen": "cinnamon" },
+      { "nombre": "Clavos de olor", "medida": "4", "imagen": "cloves" },
+      { "nombre": "Cáscara de naranja", "medida": "de 1/2 naranja (sin la parte blanca)", "imagen": "orange" },
+      { "nombre": "Esencia de vainilla", "medida": "1 cdta", "imagen": "vanilla extract" },
+      { "nombre": "Aguardiente, pisco o grapa", "medida": "250 ml (opcional)" }
+    ],
+    "pasos": [
+      "Calentar la leche con el azúcar, la canela, los clavos y la cáscara de naranja. Apenas rompa el hervor, bajar el fuego al mínimo y dejar 10 minutos para que se perfume.",
+      "Apagar y disolver el café instantáneo y la vainilla. Dejar enfriar por completo.",
+      "Colar y sumar el aguardiente. Probar y ajustar azúcar y café.",
+      "Pasar a una botella y enfriar en la heladera varias horas. Servir bien frío.",
+      "Sin alcohol: reemplazar el aguardiente por más leche. Así la pueden tomar los chicos."
+    ]
+  },
+  {
+    "slug": "ponche-navideno",
+    "nombre": "Ponche navideño mexicano",
+    "categoria": "Miscellaneous",
+    "origen": "México",
+    "porciones": 12,
+    "minutos": 60,
+    "descripcion": "Bebida caliente de las posadas mexicanas: frutas cocidas en agua con canela, tamarindo y piloncillo. Se sirve en taza, con fruta y todo.",
+    "etiquetas": ["Navidad", "Bebida", "Caliente"],
+    "ingredientes": [
+      { "nombre": "Agua", "medida": "3 litros", "imagen": "water" },
+      { "nombre": "Piloncillo o azúcar negra", "medida": "300 g", "imagen": "Brown Sugar" },
+      { "nombre": "Canela", "medida": "2 ramas", "imagen": "cinnamon" },
+      { "nombre": "Tamarindo", "medida": "50 g pelado" },
+      { "nombre": "Flor de jamaica", "medida": "20 g (opcional)" },
+      { "nombre": "Manzanas", "medida": "3", "imagen": "apples" },
+      { "nombre": "Guayabas (o peras)", "medida": "4", "imagen": "pears" },
+      { "nombre": "Tejocotes (o membrillo en cubos)", "medida": "6" },
+      { "nombre": "Ciruelas pasas", "medida": "8", "imagen": "Prunes" },
+      { "nombre": "Pasas de uva", "medida": "50 g", "imagen": "raisins" },
+      { "nombre": "Caña de azúcar", "medida": "4 trozos (opcional)" },
+      { "nombre": "Naranja", "medida": "1 en rodajas", "imagen": "orange" }
+    ],
+    "pasos": [
+      "Hervir el agua con el piloncillo, la canela, el tamarindo y la jamaica 15 minutos, hasta que el piloncillo se disuelva.",
+      "Si se usa, sacar la jamaica. Agregar la caña en bastones y los tejocotes o el membrillo, que tardan más, y cocinar 10 minutos.",
+      "Sumar las manzanas y las guayabas en cubos, las ciruelas, las pasas y la naranja. Cocinar a fuego bajo 20 a 30 minutos más, hasta que la fruta esté tierna.",
+      "Servir bien caliente en tazas con trozos de fruta. Para adultos se le puede agregar un chorrito de ron o tequila en la taza.",
+      "En Argentina: la guayaba y el tejocote son difíciles de conseguir; con pera y membrillo queda muy rico."
+    ]
+  },
+  {
+    "slug": "coquito",
+    "nombre": "Coquito",
+    "categoria": "Miscellaneous",
+    "origen": "Puerto Rico",
+    "porciones": 10,
+    "minutos": 15,
+    "descripcion": "El ponche de coco de la Navidad puertorriqueña: crema de coco, leches y canela, con ron, servido bien frío. Se licúa en minutos.",
+    "etiquetas": ["Navidad", "Bebida", "Sin cocción"],
+    "ingredientes": [
+      { "nombre": "Leche de coco", "medida": "400 ml", "imagen": "Coconut Milk" },
+      { "nombre": "Crema de coco endulzada (tipo Coco López) o 200 g de leche condensada extra", "medida": "400 ml", "imagen": "Coconut Cream" },
+      { "nombre": "Leche condensada", "medida": "395 g (1 lata)", "imagen": "Condensed Milk" },
+      { "nombre": "Leche evaporada", "medida": "1 lata (354 ml) o 300 ml de leche entera", "imagen": "Milk" },
+      { "nombre": "Canela", "medida": "1 cdta y más para servir", "imagen": "cinnamon" },
+      { "nombre": "Nuez moscada", "medida": "1 pizca", "imagen": "nutmeg" },
+      { "nombre": "Esencia de vainilla", "medida": "1 cdta", "imagen": "vanilla extract" },
+      { "nombre": "Ron blanco", "medida": "250 ml (opcional)" }
+    ],
+    "pasos": [
+      "Poner todos los ingredientes en la licuadora y licuar 1 a 2 minutos, hasta que esté bien liso.",
+      "Probar y ajustar: más ron, más canela o más leche si quedó muy espeso.",
+      "Pasar a botellas y enfriar en la heladera al menos 4 horas. La grasa del coco se separa: agitar bien antes de servir.",
+      "Servir bien frío en vasitos con canela espolvoreada. Dura una semana en la heladera.",
+      "Sin alcohol: omitir el ron y sumar 1 taza más de leche de coco."
+    ]
   }
 ]
