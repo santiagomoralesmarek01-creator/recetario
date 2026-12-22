@@ -1786,6 +1786,7 @@
   },
   {
     "slug": "masa-para-arrolladitos-primavera",
+    "imagen": "https://www.themealdb.com/images/media/meals/grhn401765687086.jpg",
     "nombre": "Masa para arrolladitos primavera",
     "categoria": "Miscellaneous",
     "origen": "Argentina",
@@ -2050,6 +2051,9 @@
   },
   {
     "slug": "vitel-tone",
+    "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Vitello_tonnato.jpg?width=800",
+    "creditoFoto": "Wikimedia Commons (ver autor y licencia)",
+    "fuenteFoto": "https://commons.wikimedia.org/wiki/File:Vitello_tonnato.jpg",
     "nombre": "Vitel toné",
     "categoria": "Beef",
     "origen": "Argentina",
@@ -2084,6 +2088,9 @@
   },
   {
     "slug": "pan-dulce",
+    "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Panettone_italiano._Pan_dulce_de_Navidad.jpg?width=800",
+    "creditoFoto": "Wikimedia Commons (ver autor y licencia)",
+    "fuenteFoto": "https://commons.wikimedia.org/wiki/File:Panettone_italiano._Pan_dulce_de_Navidad.jpg",
     "nombre": "Pan dulce casero",
     "categoria": "Dessert",
     "origen": "Argentina",
@@ -2120,6 +2127,9 @@
   },
   {
     "slug": "matambre-arrollado",
+    "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Matambre.jpg?width=800",
+    "creditoFoto": "Wikimedia Commons (ver autor y licencia)",
+    "fuenteFoto": "https://commons.wikimedia.org/wiki/File:Matambre.jpg",
     "nombre": "Matambre arrollado",
     "categoria": "Beef",
     "origen": "Argentina",
@@ -2152,6 +2162,9 @@
   },
   {
     "slug": "lengua-a-la-vinagreta",
+    "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Lengua_a_la_vinagreta.jpg?width=800",
+    "creditoFoto": "Wikimedia Commons (ver autor y licencia)",
+    "fuenteFoto": "https://commons.wikimedia.org/wiki/File:Lengua_a_la_vinagreta.jpg",
     "nombre": "Lengua a la vinagreta",
     "categoria": "Beef",
     "origen": "Argentina",
@@ -2182,6 +2195,9 @@
   },
   {
     "slug": "garrapinada",
+    "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Almendras_garrapi%C3%B1adas-Madrid.jpg?width=800",
+    "creditoFoto": "Wikimedia Commons (ver autor y licencia)",
+    "fuenteFoto": "https://commons.wikimedia.org/wiki/File:Almendras_garrapi%C3%B1adas-Madrid.jpg",
     "nombre": "Garrapiñada de maní",
     "categoria": "Dessert",
     "origen": "Argentina",
@@ -2205,6 +2221,9 @@
   },
   {
     "slug": "pionono-salado",
+    "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Piononos_agridulces_argentinos_caseros.JPG?width=800",
+    "creditoFoto": "Wikimedia Commons (ver autor y licencia)",
+    "fuenteFoto": "https://commons.wikimedia.org/wiki/File:Piononos_agridulces_argentinos_caseros.JPG",
     "nombre": "Pionono salado de jamón y queso",
     "categoria": "Starter",
     "origen": "Argentina",
@@ -2235,6 +2254,9 @@
   },
   {
     "slug": "pan-de-jamon",
+    "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Pan_de_jam%C3%B3n_casero.JPG?width=800",
+    "creditoFoto": "Wikimedia Commons (ver autor y licencia)",
+    "fuenteFoto": "https://commons.wikimedia.org/wiki/File:Pan_de_jam%C3%B3n_casero.JPG",
     "nombre": "Pan de jamón",
     "categoria": "Pork",
     "origen": "Venezuela",
@@ -2269,6 +2291,9 @@
   },
   {
     "slug": "pan-de-pascua-chileno",
+    "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Pan_de_pascua_tradicional_de_Navidad.jpg?width=800",
+    "creditoFoto": "Wikimedia Commons (ver autor y licencia)",
+    "fuenteFoto": "https://commons.wikimedia.org/wiki/File:Pan_de_pascua_tradicional_de_Navidad.jpg",
     "nombre": "Pan de pascua chileno",
     "categoria": "Dessert",
     "origen": "Chile",
@@ -2304,6 +2329,9 @@
   },
   {
     "slug": "cola-de-mono",
+    "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Cola_de_mono_en_Navidad.jpg?width=800",
+    "creditoFoto": "Wikimedia Commons (ver autor y licencia)",
+    "fuenteFoto": "https://commons.wikimedia.org/wiki/File:Cola_de_mono_en_Navidad.jpg",
     "nombre": "Cola de mono",
     "categoria": "Miscellaneous",
     "origen": "Chile",
@@ -2331,6 +2359,9 @@
   },
   {
     "slug": "ponche-navideno",
+    "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Ponche_de_frutas_navide%C3%B1o_-_1.jpg?width=800",
+    "creditoFoto": "Wikimedia Commons (ver autor y licencia)",
+    "fuenteFoto": "https://commons.wikimedia.org/wiki/File:Ponche_de_frutas_navide%C3%B1o_-_1.jpg",
     "nombre": "Ponche navideño mexicano",
     "categoria": "Miscellaneous",
     "origen": "México",
@@ -2362,6 +2393,9 @@
   },
   {
     "slug": "coquito",
+    "imagen": "https://commons.wikimedia.org/wiki/Special:FilePath/Coquito_in_a_glass.jpg?width=800",
+    "creditoFoto": "Wikimedia Commons (ver autor y licencia)",
+    "fuenteFoto": "https://commons.wikimedia.org/wiki/File:Coquito_in_a_glass.jpg",
     "nombre": "Coquito",
     "categoria": "Miscellaneous",
     "origen": "Puerto Rico",
